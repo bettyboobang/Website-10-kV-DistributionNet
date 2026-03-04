@@ -2,23 +2,33 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
-    <title>Моніторинг мережі 10 Кв</title>
-    <link rel="stylessheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моніторинг розподільчої мережі 10 кВ</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>Моніторинг розподільчої мережі 10 Кв</h1>
+            <h1>Розподільна мережа 10 кВ</h1>
             <div class="controls">
                 <button id="updateBtn">Оновити дані</button>
-                 <button id="autoBtn">Автооновлення: ВИМК</button>
-                 <span id="timestamp">Останне оновлення: --:--:--</span>
+                <button id="autoBtn">Автооновлення: ВИМК</button>
+                <span id="timestamp">Система очікує запуску...</span>
             </div>
         </header>
-        <main id="dashboard" class="grid=container">
-            </main>        
+
+        <main id="dashboard" class="grid-container"></main>        
+
+        <div class="chart-wrapper">
+            <h2>Динаміка напруги по фазах (кВ)</h2>
+            <div class="chart-container">
+                <canvas id="voltageChart"></canvas>
+            </div>
+        </div>
     </div>
+
+    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>    
 </html>
